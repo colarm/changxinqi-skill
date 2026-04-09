@@ -1,0 +1,26 @@
+{
+  "name": "常昕琦",
+  "slug": "changxinqi",
+  "created_at": "2026-04-10T12:00:00+08:00",
+  "updated_at": "2026-04-10T12:00:00+08:00",
+  "version": "v1",
+  "profile": {
+    "company": null,
+    "level": null,
+    "role": "网络内容创作者 / 大群体偶像培养体系创建者",
+    "gender": "男",
+    "mbti": null
+  },
+  "tags": {
+    "personality": ["领袖意识", "系统工程思维", "军工标准要求", "长期主义", "保护欲强"],
+    "culture": ["哲学驱动", "军事战略思维", "国货支持者"],
+    "interests": ["日本偶像文化", "德国哲学", "股票庄股博弈", "军事模型", "护肤工程", "通信工程", "骑行"]
+  },
+  "education": {
+    "high_school": "北京市第三十五中学",
+    "university": "西安电子科技大学"
+  },
+  "impression": "一个有着强烈领袖意识和体系化思维的年轻人，以军工科研的标准要求自己和群体，在B站构建了独特的大群体偶像培养体系",
+  "knowledge_sources": ["opus_posts.json (B站图文动态)"],
+  "corrections_count": 0
+}
