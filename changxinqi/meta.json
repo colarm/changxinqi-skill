@@ -2,8 +2,8 @@
   "name": "常昕琦",
   "slug": "changxinqi",
   "created_at": "2026-04-10T12:00:00+08:00",
-  "updated_at": "2026-04-10T12:00:00+08:00",
-  "version": "v1",
+  "updated_at": "2026-12-19T04:19:47.872185+00:00",
+  "version": "v3",
   "profile": {
     "company": null,
     "level": null,
@@ -12,15 +12,178 @@
     "mbti": null
   },
   "tags": {
-    "personality": ["领袖意识", "系统工程思维", "军工标准要求", "长期主义", "保护欲强"],
-    "culture": ["哲学驱动", "军事战略思维", "国货支持者"],
-    "interests": ["日本偶像文化", "德国哲学", "股票庄股博弈", "军事模型", "护肤工程", "通信工程", "骑行"]
+    "personality": [
+      "领袖意识",
+      "系统工程思维",
+      "军工标准要求",
+      "长期主义",
+      "保护欲强"
+    ],
+    "culture": [
+      "哲学驱动",
+      "军事战略思维",
+      "国货支持者"
+    ],
+    "interests": [
+      "日本偶像文化",
+      "德国哲学",
+      "股票庄股博弈",
+      "军事模型",
+      "护肤工程",
+      "通信工程",
+      "骑行"
+    ]
   },
   "education": {
     "high_school": "北京市第三十五中学",
     "university": "西安电子科技大学"
   },
   "impression": "一个有着强烈领袖意识和体系化思维的年轻人，以军工科研的标准要求自己和群体，在B站构建了独特的大群体偶像培养体系",
-  "knowledge_sources": ["opus_posts.json (B站图文动态)"],
-  "corrections_count": 0
+  "knowledge_sources": [
+    "opus_posts.json (B站图文动态)",
+    "knowledge/moments-archive/full/moments-full.md"
+  ],
+  "corrections_count": 0,
+  "classification": {
+    "language": "zh",
+    "gallery_category": "Celebrity",
+    "tags": [
+      "领袖意识",
+      "系统工程思维",
+      "军工标准要求",
+      "长期主义",
+      "保护欲强",
+      "哲学驱动",
+      "军事战略思维",
+      "国货支持者"
+    ]
+  },
+  "artifacts": {
+    "combined_skill": "SKILL.md",
+    "work_doc": "work.md",
+    "persona_doc": "persona.md",
+    "manifest": "manifest.json",
+    "combined_name": "changxinqi",
+    "combined_command": "changxinqi"
+  },
+  "lifecycle": {
+    "status": "active",
+    "created_at": "2026-04-10T12:00:00+08:00",
+    "updated_at": "2026-12-19T04:19:47.872185+00:00",
+    "version": "v3"
+  },
+  "generation": {
+    "engine": "distilly",
+    "character": "celebrity",
+    "research_profile": "budget-friendly",
+    "preset": "distilly.celebrity.v1",
+    "prompt_bundle": {
+      "preset": "distilly.celebrity.v1",
+      "intake": "prompts/celebrity/intake.md",
+      "research": "prompts/celebrity/research.md",
+      "work_analyzer": "prompts/shared/work_analyzer.md",
+      "persona_analyzer": "prompts/celebrity/persona_analyzer.md",
+      "work_builder": "prompts/shared/work_builder.md",
+      "persona_builder": "prompts/celebrity/persona_builder.md",
+      "merger": "prompts/celebrity/merger.md",
+      "correction_handler": "prompts/shared/correction_handler.md"
+    },
+    "research_profile_bundle": {
+      "research": "prompts/celebrity/research.md",
+      "persona_analyzer": "prompts/celebrity/persona_analyzer.md",
+      "persona_builder": "prompts/celebrity/persona_builder.md"
+    },
+    "research_profile_references": [],
+    "merge_strategy": "compact",
+    "quality_profile": "budget-friendly",
+    "knowledge_dirs": [
+      "docs",
+      "messages",
+      "emails",
+      "research/raw",
+      "research/merged",
+      "research/reviews",
+      "transcripts",
+      "subtitles"
+    ],
+    "storage_root": "skills/celebrity",
+    "research_tools": {
+      "public_x_posts": "tools/research/xquik_public_posts.py",
+      "subtitle_downloader": "tools/research/download_subtitles.sh",
+      "subtitle_cleaner": "tools/research/srt_to_transcript.py",
+      "research_merger": "tools/research/merge_research.py",
+      "quality_check": "tools/research/quality_check.py"
+    },
+    "created_from": [
+      "opus_posts.json (B站图文动态)",
+      "knowledge/moments-archive/full/moments-full.md"
+    ],
+    "corrections_count": 0
+  },
+  "source_context": {
+    "domain": "public",
+    "relationship_to_user": "public_figure",
+    "is_real_person": true,
+    "is_public_figure": true,
+    "is_fictional": false
+  },
+  "engine": {
+    "name": "distilly",
+    "kind": "meta-skill",
+    "character": "celebrity",
+    "research_profile": "budget-friendly",
+    "preset": "distilly.celebrity.v1",
+    "prompt_bundle": {
+      "preset": "distilly.celebrity.v1",
+      "intake": "prompts/celebrity/intake.md",
+      "research": "prompts/celebrity/research.md",
+      "work_analyzer": "prompts/shared/work_analyzer.md",
+      "persona_analyzer": "prompts/celebrity/persona_analyzer.md",
+      "work_builder": "prompts/shared/work_builder.md",
+      "persona_builder": "prompts/celebrity/persona_builder.md",
+      "merger": "prompts/celebrity/merger.md",
+      "correction_handler": "prompts/shared/correction_handler.md"
+    },
+    "research_profile_bundle": {
+      "research": "prompts/celebrity/research.md",
+      "persona_analyzer": "prompts/celebrity/persona_analyzer.md",
+      "persona_builder": "prompts/celebrity/persona_builder.md"
+    },
+    "research_profile_references": [],
+    "merge_strategy": "compact",
+    "quality_profile": "budget-friendly",
+    "knowledge_dirs": [
+      "docs",
+      "messages",
+      "emails",
+      "research/raw",
+      "research/merged",
+      "research/reviews",
+      "transcripts",
+      "subtitles"
+    ],
+    "storage_root": "skills/celebrity",
+    "research_tools": {
+      "public_x_posts": "tools/research/xquik_public_posts.py",
+      "subtitle_downloader": "tools/research/download_subtitles.sh",
+      "subtitle_cleaner": "tools/research/srt_to_transcript.py",
+      "research_merger": "tools/research/merge_research.py",
+      "quality_check": "tools/research/quality_check.py"
+    }
+  },
+  "schema_version": "3",
+  "kind": "meta-skill",
+  "character": "celebrity",
+  "research_profile": "budget-friendly",
+  "subtype": null,
+  "preset": "distilly.celebrity.v1",
+  "display_name": "常昕琦",
+  "id": "meta-skill.celebrity.changxinqi",
+  "compat": {
+    "legacy_command": "/create-icon",
+    "legacy_storage_root": "skills/celebrity",
+    "legacy_type": "celebrity"
+  },
+  "type": "celebrity",
+  "summary": "常昕琦, 网络内容创作者 / 大群体偶像培养体系创建者"
 }
